@@ -34,7 +34,7 @@ public class ex1 {
                 startingNameCount++;
             }
         }
-        System.out.println("Longest Name: " + longestName);
+        System.out.println("Longest name: " + longestName);
         Collections.sort(students);
         System.out.println("Sorted List");
         for (String student :students){
@@ -43,4 +43,5 @@ public class ex1 {
         System.out.println("Number of names starting with A:" + startingNameCount);
 
     }
+
 }
